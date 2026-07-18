@@ -1,7 +1,7 @@
-![alt](url)Eliza AI Chatbot System
+# Eliza AI Chatbot System
 ***
 
-Overview
+## Overview
 ***
 
 ELIZA is a basic artificial intelligence chatbot simulation system that mimics an user-psychologist dialogue. The system analyzes user input, determines conversation themes, and produces suitable responses using C++ regular expressions.
@@ -10,7 +10,7 @@ The user's natural language sentences are processed by the chatbot without the n
 
 In order to identify recurring responses, the system keeps track of user conversations and invites users to contribute more details. Relationships, issues, money, health, education, and entertainment are just a few of the conversation areas that the chatbot can handle.
 ***
-Major Components
+## Major Components
 ***
 1. Chatbot Controller
 
@@ -56,13 +56,13 @@ Handles academic-related conversations.
 
 Handles conversations about hobbies and recreational activities.
 ***
-System Data Structures 
+## System Data Structures 
 ***
 Vector 
 
 Ordered Map
 ***
-System Diagram
+## System Diagram
 ***
 
 <img width="397" height="811" alt="System_Diagram drawio" src="https://github.com/user-attachments/assets/3e12b51c-7847-4588-8690-b0f20e5547f4" />
