@@ -1,4 +1,4 @@
-Eliza AI Chatbot System
+![alt](url)Eliza AI Chatbot System
 ***
 
 Overview
@@ -61,4 +61,7 @@ System Data Structures
 Vector 
 
 Ordered Map
+***
+<img width="397" height="811" alt="System_Diagram drawio" src="https://github.com/user-attachments/assets/3e12b51c-7847-4588-8690-b0f20e5547f4" />
+
 ***
